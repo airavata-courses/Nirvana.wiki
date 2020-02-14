@@ -26,7 +26,7 @@ This document provides the instructions to run this application on your machine.
 4. Now, you can find the packages to be installed in file hosting_details.txt. Please install the python packages 
    and run the database queries for creating the tables which store the UserManagement and SessionManagement data. 
    
-5. Running the different Microservices:
+5. Running the different Microservices: Switch to the different folders for each Microservice.
    * Session Management: 
      run Program.cs
 
