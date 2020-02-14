@@ -8,7 +8,7 @@ Team Members:
 Technologies:
 1. Frontend: ReactJS
 2. Backend: Python,C# and Java
-3. Database: MySQL, PostGRESQl
+3. Database: MySQL, PostGRESQL
 
 This document provides the instructions to run this application on your machine.
 
@@ -44,5 +44,8 @@ This document provides the instructions to run this application on your machine.
 
    * API- Gateway: 
      run app.py
+    
+   * User Interface:
+     npm start
 
 Note: All our databases are hosted on Heroku. All the microservices should be running on different terminals. 
