@@ -1,12 +1,48 @@
 Welcome to the Nirvana wiki!
 
-Switch to Alpha Testing Branch
-install docker on your laptop
-go to docker files and run the command "docker-compose up" (this will create the zookeeper and the kafka containers)
-you can check the containers status by "docker ps -a" // make sure your kafka is running on 9092 port // api will run on 5000 so that port should be empty too
-Now all your setup is done
+Team Members: 
+1. Raj Deepak Nandu
+2. Nahush Raichura
+3. Juhi Deshkar
 
-go to hosting_details.txt and install the python packages mentioned
-go to api gateway folder and run python app.py --> the flask server should now be running on 5000
-go to microservices and fire up the 3 microservices a. session_management/SessionManagement/SessionManagement microservice -> run Program.cs (c#) b. user_management_microservice/src/main/java/ microservice -> run Main.java (java) c. data_retrieval microservice -> run app.py (python)
-Note: all our databases are hosted online so you do not need to run those also all microservices should be running on different terminals
+Technologies:
+1. Frontend: ReactJS
+2. Backend: Python,C# and Java
+3. Database: MySQL, PostGRESQl
+
+This document provides the instructions to run this application on your machine.
+
+1. Clone the repository **https://github.com/airavata-courses/Nirvana.git** and switch to Alpha_Testing branch.
+
+2. Download and install docker on your machine. 
+   [Docker installation](https://docs.docker.com/install/)
+
+3. For the creation of the Zookeeper and Kafka containers, go to the "docker files" folder and run the following 
+   command.
+   **docker-compose up**
+   One can check the containers statuses using the command:
+   **docker ps -a**
+  
+4. Now, you can find the packages to be installed in file hosting_details.txt. Please install the python packages 
+   and run the database queries for creating the tables which store the UserManagement and SessionManagement data. 
+   
+5. Running the different Microservices:
+   * Session Management: 
+     run Program.cs
+
+   * User Management: 
+     run Main.java
+
+   * Data Retrieval: 
+     run app.py
+
+   * Model Execution:
+     run app.py
+
+   * Data Analysis and Visualisation:
+     run app.py
+
+   * API- Gateway: 
+     run app.py
+
+Note: All our databases are hosted on Heroku. All the microservices should be running on different terminals. 
