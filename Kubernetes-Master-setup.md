@@ -25,7 +25,8 @@ EOF
 
 12. sudo kubectl apply -f https://docs.projectcalico.org/v3.11/manifests/calico.yaml
 
-13. sudo kubectl get nodes 
+13. sudo kubectl get nodes
+
 Running the command No.13 you should see your kubernetes master in the ready state
 
 
