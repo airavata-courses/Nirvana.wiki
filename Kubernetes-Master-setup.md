@@ -14,6 +14,7 @@ EOF
 6. sudo apt-mark hold kubelet kubeadm kubectl
 
 7. sudo kubeadm init --pod-network-cidr=192.168.1.90/16 --apiserver-advertise-address=10.0.0.142 <This_is_your_machines_static_ip_address>
+_Note that running this command will give you a token and sha key we will use this token and sha key to join the worker to the slave_
 
 8. mkdir -p $HOME/.kube
 
