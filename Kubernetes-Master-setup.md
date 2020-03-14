@@ -3,7 +3,7 @@
 
 2. curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -
 
-3.cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
+3. cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
 deb https://apt.kubernetes.io/ kubernetes-xenial main
 EOF
 
@@ -13,7 +13,7 @@ EOF
 
 6. sudo apt-mark hold kubelet kubeadm kubectl
 
-7.  sudo kubeadm init --pod-network-cidr=192.168.1.90/16 --apiserver-advertise-address=10.0.0.142 <This_is_your_machines_static_ip_address>
+7. sudo kubeadm init --pod-network-cidr=192.168.1.90/16 --apiserver-advertise-address=10.0.0.142 <This_is_your_machines_static_ip_address>
 
 8. mkdir -p $HOME/.kube
 
