@@ -17,3 +17,5 @@ EOF
 7. sudo kubeadm join 10.0.0.142:6443 --token 4m59pi.9580tcjj6pitjjxs --discovery-token-ca-cert-hash sha256:48c2d00d3b849e48b4d51886f231d781a896923b16853ac1c05ca5b9acccd8ac
 
 _The token and sha key out here is the token and sha key we got after running the init command on master_
+
+Now when you run the command "kubectl get nodes" on master you should see the worker connected and the status of the worker should be ready.
