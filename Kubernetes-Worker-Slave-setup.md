@@ -19,3 +19,5 @@ EOF
 _The token and sha key out here is the token and sha key we got after running the init command on master_
 
 Now when you run the command "kubectl get nodes" on master you should see the worker connected and the status of the worker should be ready.
+
+![](/Users/juhi/Desktop/Screenshot\ 2020-03-20\ at\ 5.36.40\ PM.png )
