@@ -16,7 +16,7 @@ systemctl status jenkins
 
 To access our Jenkins builds:
 
-1. Follow the URL http://149.165.156.236:8080/ to view all the builds for our project. You can use username/password as admin/admin to login.
+1. Follow the URL http://149.165.156.14:8080/ to view all the builds for our project. You can use username/password as jdeshkar/qwerty to login.
 
 ### To trigger the builds:
 
