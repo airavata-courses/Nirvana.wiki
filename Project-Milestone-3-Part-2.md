@@ -11,7 +11,7 @@ The following are the problems in the assignment-2 deployment of this project.
     functionality that tracks the flow of user requests between microservices.
 
 # Differences from Initial Problem Statement: 
-On identifying the problems in the deployment of the project, we aimed at finding solutions to those using Service Mesh. Unfortunately, we were unable to establish a secure communication between the services. Although, we were able to distribute traffic between the different versions of the microservice and also trace the sent requests.
+On identifying the problems in the deployment of the project, we aimed at finding solutions to those using Service Mesh. Since our instances were deleted from IU Jetstream, we had to re-implement everything we did in the assignment 2. As a result, we were unable to establish a secure communication between the services. Although, we were able to distribute traffic between the different versions of the microservice and also trace the sent requests.
 
 # Problem Statement Development:
 The following are the GitHub issues which were raised:
