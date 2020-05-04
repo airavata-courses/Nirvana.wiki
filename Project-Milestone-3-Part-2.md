@@ -1,7 +1,7 @@
 # Problem Statement
 The following are the problems in the assignment-2 deployment of this project.
 
-### Traffic Distribution:
+### Traffic Distribution
     In the deployment, there was no way to control traffic between different versions of the microservice.
 ### Secure service-to-service communication:
     The communication between microservices is not encrypted and thus increasing the security vulnerability of the 
