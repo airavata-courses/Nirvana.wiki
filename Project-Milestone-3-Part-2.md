@@ -11,6 +11,16 @@ On identifying the problems in the deployment of the project, we aimed at findin
 # Problem Statement Development:
 The following are the GitHub issues which were raised:
 
+* https://github.com/airavata-courses/Nirvana/issues/54
+* https://github.com/airavata-courses/Nirvana/issues/55
+* https://github.com/airavata-courses/Nirvana/issues/56
+* https://github.com/airavata-courses/Nirvana/issues/57
+* https://github.com/airavata-courses/Nirvana/issues/58
+* https://github.com/airavata-courses/Nirvana/issues/59
+* https://github.com/airavata-courses/Nirvana/issues/60
+* https://github.com/airavata-courses/Nirvana/issues/61
+* https://github.com/airavata-courses/Nirvana/issues/62
+* https://github.com/airavata-courses/Nirvana/issues/63
 
 The following is the Slack link to our discussion regarding the project development:
 https://app.slack.com/client/TT19E0EV7/CTB0YMUP6
