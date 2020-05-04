@@ -1,9 +1,14 @@
 # Problem Statement
 The following are the problems in the current deployment of this project
 
-### Traffic Distribution - In the current deployment, there is no way to control traffic between different versions of the microservice.
-### Secure service-to-service communication - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application.
-### Request Traceability - The request sent by users is not logged and as a result, debugging becomes very difficult. We need to add functions that tracks the flow of user requests between microservices.
+### Traffic Distribution:
+    In the current deployment, there is no way to control traffic between different versions of the microservice.
+### Secure service-to-service communication:
+    The communication between microservices is not encrypted and thus increasing the security vulnerability of the 
+    web application.
+### Request Traceability:
+    The request sent by users is not logged and as a result, debugging becomes very difficult. We need to add 
+    functions that tracks the flow of user requests between microservices.
 
 # Differences from Initial Problem Statement: 
 On identifying the problems in the deployment of the project, we aimed at finding solutions to those using Service Mesh. Unfortunately, we were unable to establish a secure communication between the services. Although, we were able to distribute traffic between the different versions of the microservice and also trace the sent requests.
