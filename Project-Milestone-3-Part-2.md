@@ -22,9 +22,11 @@ To investigate the problem, we used Istio’s diverse feature set to successfull
 We first started by installing Istio on our Kubernetes cluster. Following are the steps we followed to do so:
 
 1. We first download the latest Istio version.
+
    $ curl -L https://istio.io/downloadIstio | sh -
 
 2. Move to the Istio package directory.
+
    $ cd istio-1.5.2
 
 3. Install the default Istio configuration profile using the following command:
