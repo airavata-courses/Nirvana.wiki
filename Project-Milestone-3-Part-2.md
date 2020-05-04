@@ -1,1 +1,60 @@
-Problem statement
+The following are the problems in the current deployment of this project
+
+Traffic Distribution - In the current deployment, there is no way to control traffic between different versions of the microservice.
+Secure service-to-service communication - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application.
+Request Traceability - The request sent by users is not logged and as a result, debugging becomes very difficult. We need to add functions that tracks the flow of user requests between microservices.
+
+Differences from Initial Problem Statement: 
+On identifying the problems in the deployment of the project, we aimed at finding solutions to those using Service Mesh. Unfortunately, we were unable to establish a secure communication between the services. Although, we were able to distribute traffic between the different versions of the microservice and also trace the sent requests.
+
+Problem Statement Development:
+The following are the GitHub issues which were raised:
+
+
+The following is the Slack link to our discussion regarding the project development:
+https://app.slack.com/client/TT19E0EV7/CTB0YMUP6
+
+Methodology:
+To investigate the problem, we used Istio’s diverse feature set to successfully and efficiently run a distributed microservice architecture. It provided a uniform way to secure, connect, and monitor microservices. Istio made it easy to create a network of deployed services with load balancing, service-to-service authentication, monitoring,  no code changes in the application. For this purpose we used Istio's observability dashboard Kiali to help us understand the structure of our service mesh by inferring the topology, and also provided the health of our mesh. 
+
+Implementation: 
+We first started by installing Istio on our Kubernetes cluster. Following are the steps we followed to do so:
+
+1. We first download the latest Istio version.
+   $ curl -L https://istio.io/downloadIstio | sh -
+
+2. Move to the Istio package directory.
+   $ cd istio-1.5.2
+
+3. Install the default Istio configuration profile using the following command:
+   $ istioctl manifest apply --set profile=demo
+
+4. Add a namespace label to instruct Istio to automatically inject Envoy sidecar proxies when we deploy the 
+   application later. This sidecar injection facilitates the inbound and outbound traffic for each service.
+   $ kubectl label namespace default istio-injection=enabled
+
+To use the Kiali and Grafana dashboards, we apply the yaml file.
+
+https://github.com/airavata-courses/Nirvana/commit/893b5554b0854816de85f40ba4690b06259b4268
+
+To access the dashboards, we use the following command:
+   $ istioctl dashboard kiali
+   $ istioctl dashboard grafana
+
+Following are the dashboards: 
+   http://149.165.169.122:32000/kiali
+   http://149.165.169.122:32000/grafana
+
+To login into the dashboards, the following credentials can be used:
+   username: admin
+   password: admin
+
+Once, this was completed we created different versions of the microservice, so that we could manage the traffic between the different versions. All these versions and the communication between them is depicted graphically on Kiali.
+
+
+Evaluation: 
+To evaluate the Service mesh, we had to generate traffic so as to determine if the functionality was working. We did that using JMeter and Postman to fire the requests to the services.
+
+Conclusions and Outcomes: What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
+
+Team Member Contributions: Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
