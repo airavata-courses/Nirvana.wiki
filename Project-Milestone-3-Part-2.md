@@ -21,19 +21,21 @@ To investigate the problem, we used Istio’s diverse feature set to successfull
 # Implementation: 
 We first started by installing Istio on our Kubernetes cluster. Following are the steps we followed to do so:
 
-1. We first download the latest Istio version.
+1. We first downloaded the latest Istio version.
 
    $ curl -L https://istio.io/downloadIstio | sh -
 
-2. Move to the Istio package directory.
+2. Then move to the Istio package directory.
 
    $ cd istio-1.5.2
 
 3. Install the default Istio configuration profile using the following command:
+
    $ istioctl manifest apply --set profile=demo
 
 4. Add a namespace label to instruct Istio to automatically inject Envoy sidecar proxies when we deploy the 
    application later. This sidecar injection facilitates the inbound and outbound traffic for each service.
+
    $ kubectl label namespace default istio-injection=enabled
 
 To use the Kiali and Grafana dashboards, we apply the yaml file.
@@ -64,4 +66,10 @@ The implementation of Istio added the Traffic management functionality to the pr
 
 # Team Member Contributions: 
 For the successful completion of this project, each of the members contributed equally. We had the various tasks divided amongst us and had issues assigned. With equal enthusiasm we discussed on how we would go about the project. 
-Following are the issues and tasks assigned to each team member
+Following are the issues and tasks assigned to each team member:
+
+Juhi:
+
+Nahush:
+
+Raj:
