@@ -60,6 +60,8 @@ Following are the dashboards:
    * http://149.165.169.122:32000/kiali
    * http://149.165.169.122:31002/?orgId=1
 
+   https://github.com/airavata-courses/Nirvana/blob/master/kiali-dashboard.png
+
 To login into the dashboards, the following credentials can be used:
    username: admin
    password: admin
