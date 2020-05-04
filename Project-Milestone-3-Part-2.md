@@ -49,7 +49,7 @@ To access the dashboards, we use the following command:
 
 Following are the dashboards: 
    http://149.165.169.122:32000/kiali
-   http://149.165.169.122:32000/grafana
+   http://149.165.169.122:31002/?orgId=1
 
 To login into the dashboards, the following credentials can be used:
    username: admin
