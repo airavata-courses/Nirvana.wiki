@@ -1,24 +1,24 @@
 # Problem Statement
 The following are the problems in the current deployment of this project
 
-Traffic Distribution - In the current deployment, there is no way to control traffic between different versions of the microservice.
-Secure service-to-service communication - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application.
-Request Traceability - The request sent by users is not logged and as a result, debugging becomes very difficult. We need to add functions that tracks the flow of user requests between microservices.
+### Traffic Distribution - In the current deployment, there is no way to control traffic between different versions of the microservice.
+### Secure service-to-service communication - The communication between microservices is not encrypted and thus increasing the security vulnerability of the web application.
+### Request Traceability - The request sent by users is not logged and as a result, debugging becomes very difficult. We need to add functions that tracks the flow of user requests between microservices.
 
-Differences from Initial Problem Statement: 
+# Differences from Initial Problem Statement: 
 On identifying the problems in the deployment of the project, we aimed at finding solutions to those using Service Mesh. Unfortunately, we were unable to establish a secure communication between the services. Although, we were able to distribute traffic between the different versions of the microservice and also trace the sent requests.
 
-Problem Statement Development:
+# Problem Statement Development:
 The following are the GitHub issues which were raised:
 
 
 The following is the Slack link to our discussion regarding the project development:
 https://app.slack.com/client/TT19E0EV7/CTB0YMUP6
 
-Methodology:
+# Methodology:
 To investigate the problem, we used Istio’s diverse feature set to successfully and efficiently run a distributed microservice architecture. It provided a uniform way to secure, connect, and monitor microservices. Istio made it easy to create a network of deployed services with load balancing, service-to-service authentication, monitoring,  no code changes in the application. For this purpose we used Istio's observability dashboard Kiali to help us understand the structure of our service mesh by inferring the topology, and also provided the health of our mesh. 
 
-Implementation: 
+# Implementation: 
 We first started by installing Istio on our Kubernetes cluster. Following are the steps we followed to do so:
 
 1. We first download the latest Istio version.
@@ -53,13 +53,13 @@ To login into the dashboards, the following credentials can be used:
 Once, this was completed we created different versions of the microservice, so that we could manage the traffic between the different versions. All these versions and the communication between them is depicted graphically on Kiali.
 
 
-Evaluation: 
+# Evaluation: 
 To evaluate the Service mesh, we had to generate traffic so as to determine if the functionality was working. We did that using JMeter and Postman to fire the requests to the services.
 
-Conclusions and Outcomes: 
+# Conclusions and Outcomes: 
 The implementation of Istio added the Traffic management functionality to the project. By creating different versions of the services, we could split the traffic percentage-based amongst the versions. Istio also added observability to the project. All the services, their different versions, request flow and also the health of each of the services could be observed and monitored on the Kiali dashboard.With the injection of the side-car, we did not to make any changes to the code since all the requests inbound and outbound from the service would be handled by this side-car. 
 
 
-Team Member Contributions: 
+# Team Member Contributions: 
 For the successful completion of this project, each of the members contributed equally. We had the various tasks divided amongst us and had issues assigned. With equal enthusiasm we discussed on how we would go about the project. 
 Following are the issues and tasks assigned to each team member
