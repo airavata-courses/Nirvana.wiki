@@ -55,6 +55,8 @@ Once, this was completed we created different versions of the microservice, so t
 Evaluation: 
 To evaluate the Service mesh, we had to generate traffic so as to determine if the functionality was working. We did that using JMeter and Postman to fire the requests to the services.
 
-Conclusions and Outcomes: What did you conclude based on your evaluations? How do you objectively substantiate your conclusions?  Negative conclusions are acceptable if properly substantiated.
+Conclusions and Outcomes: 
+The implementation of Istio added the Traffic management functionality to the project. By creating different versions of the services, we could split the traffic percentage-based amongst the versions. Istio also added observability to the project. All the services, their different versions, request flow and also the health of each of the services could be observed and monitored on the Kiali dashboard.With the injection of the side-car, we did not to make any changes to the code since all the requests inbound and outbound from the service would be handled by this side-car. 
+
 
 Team Member Contributions: Summarize what each team member contributed. Each team member should list git commits, issues, pull requests, and discussion list posts to substantiate effort. 
