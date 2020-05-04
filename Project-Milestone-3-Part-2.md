@@ -69,7 +69,18 @@ For the successful completion of this project, each of the members contributed e
 Following are the issues and tasks assigned to each team member:
 
 Juhi:
+https://github.com/airavata-courses/Nirvana/issues/58
+https://github.com/airavata-courses/Nirvana/issues/60
+https://github.com/airavata-courses/Nirvana/issues/62
+https://github.com/airavata-courses/Nirvana/issues/63
 
 Nahush:
-
+https://github.com/airavata-courses/Nirvana/issues/58
+https://github.com/airavata-courses/Nirvana/issues/59
+https://github.com/airavata-courses/Nirvana/issues/60
+https://github.com/airavata-courses/Nirvana/issues/61
 Raj:
+https://github.com/airavata-courses/Nirvana/issues/54
+https://github.com/airavata-courses/Nirvana/issues/55
+https://github.com/airavata-courses/Nirvana/issues/56
+https://github.com/airavata-courses/Nirvana/issues/58
